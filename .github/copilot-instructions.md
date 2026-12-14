@@ -8,3 +8,4 @@
 - Keep changes minimal, avoid breaking the build, and never commit secrets.
 - Apply SOLID principles: keep classes and functions small with a single responsibility, and depend on abstractions (interfaces or contracts) rather than concrete implementations across module boundaries.
 - Use descriptive, readable names for methods, variables, and classes. Avoid abbreviations and single-letter names, except conventional loop indices.
+- Whenever a pull request is merged, delete its source branch from GitHub and locally unless the user explicitly requests to keep it.
