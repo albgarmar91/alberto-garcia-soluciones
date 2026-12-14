@@ -1,9 +1,9 @@
 # Alberto García · Soluciones digitales
 
-Página comercial genérica de una sola página para negocios locales que no quieren perder clientes. Presenta dos servicios:
+Página comercial de una sola página para negocios locales que no quieren perder clientes, publicada en https://alberto-garcia-soluciones.pages.dev. Presenta dos servicios:
 
-1. **Clínicas veterinarias independientes**: recall preventivo de vacunas, desparasitaciones y revisiones, con avisos preparados para aprobación y seguimiento hasta recuperar la cita. Pack inicial de 90 días: 500 €, sin suscripción inicial ni renovación automática, impuestos no incluidos. Continuidad opcional posterior: 60 €/mes.
-2. **Reformas y oficios del hogar**: sistema de solicitudes de presupuesto por WhatsApp, página orientada a pedir presupuesto, registro y seguimiento de solicitudes y presupuestos pendientes, y petición de reseñas. Pack inicial de 90 días: 600 €, sin suscripción inicial ni renovación automática, impuestos no incluidos. Continuidad opcional posterior: 50 €/mes.
+1. **Clínicas veterinarias independientes**: seguimiento de vacunas, desparasitaciones y revisiones, con avisos preparados para aprobación y seguimiento hasta recuperar la cita. Pack de 90 días: 300 € en dos pagos de 150 €, sin suscripción inicial ni renovación automática, impuestos no incluidos. Continuidad opcional posterior: 40 €/mes.
+2. **Reformas y oficios del hogar**: sistema de solicitudes de presupuesto por WhatsApp, página orientada a pedir presupuesto, registro y seguimiento de solicitudes y presupuestos pendientes, y petición de reseñas. Pack de 90 días: 400 € en dos pagos de 200 €, sin suscripción inicial ni renovación automática, impuestos no incluidos. Continuidad opcional posterior: 40 €/mes. Cuesta algo más porque incluye construir la página de solicitudes.
 
 > Estado: página comercial y portfolio público. No se muestran clientes ni resultados que no existan.
 
@@ -31,7 +31,8 @@ Negocios locales pierden clientes por seguimiento débil: vencimientos que no se
 
 - HTML, CSS y JavaScript en un único `index.html`, sin dependencias de servidor.
 - Diseño responsive y modo oscuro.
-- Pensada para alojarse como sitio estático gratuito, por ejemplo en Cloudflare Pages conectado a este repositorio.
+- Alojada como sitio estático gratuito en Cloudflare Pages, conectado a este repositorio: cada cambio en `main` se publica solo.
+- Tarjeta de vista previa al compartir (`compartir.jpg`, 1200×630) enlazada con etiquetas Open Graph, para que el enlace se vea con imagen en WhatsApp y LinkedIn.
 
 ## Contacto
 
@@ -43,11 +44,11 @@ Negocios locales pierden clientes por seguimiento débil: vencimientos que no se
 ## Condiciones del pack de 90 días mostradas en la web
 
 - Pack inicial de 90 días, sin suscripción inicial ni renovación automática.
-- Veterinarias: 500 € en dos pagos de 250 €; reformas: 600 € en dos pagos de 300 €. Impuestos no incluidos.
+- Veterinarias: 300 € en dos pagos de 150 €; reformas: 400 € en dos pagos de 200 €. Impuestos no incluidos.
 - Segundo pago ligado a hito: primer informe entregado en veterinarias; página publicada y seguimiento activo en reformas.
-- Al día 90, con informe final, el cliente decide si continúa mes a mes: 60 €/mes en veterinarias y 50 €/mes en reformas, sin permanencia y con cancelación de 15 días.
+- Al día 90, con informe final, el cliente decide si continúa mes a mes: 40 €/mes en veterinarias y 40 €/mes en reformas, sin permanencia y con cancelación de 15 días.
 - Garantía de proceso, no de resultados: devolución de la parte no ejecutada si no se entrega lo prometido en el plazo acordado; sin prometer clientes, citas ni ingresos.
-- Si continúa los 9 meses restantes del primer año: 1.040 € en veterinarias y 1.050 € en reformas, impuestos no incluidos.
+- Si continúa los 9 meses restantes del primer año: 660 € en veterinarias y 760 € en reformas, impuestos no incluidos.
 - Volumen incluido y costes de terceros definidos en la página para acotar el servicio manual.
 
 ## Pendiente
